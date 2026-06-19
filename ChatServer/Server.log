@@ -1,0 +1,16 @@
+Reading message file
+Waiting for connections
+New user Deepanshu logging on at Jun 18, 2026 12:43 pm from 127.0.0.1
+There are 1 users connected
+New user testuser logging on at Jun 18, 2026 12:45 pm from 127.0.0.1
+There are 2 users connected
+User Deepanshu disconnected at Jun 18, 2026 01:28 pm
+There are 1 users connected
+User testuser disconnected at Jun 18, 2026 01:28 pm
+There are 0 users connected
+Server shutting down...
+No users connected
+Peak connections this session: 2
+Total connections this session: 2
+Saving user messages
+Closing log file
